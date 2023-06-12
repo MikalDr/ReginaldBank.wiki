@@ -4,3 +4,4 @@ ReginaldBank is a discord bot centered around managing and keeping track of a Dn
 and equipment.
 
 * [Commands](https://github.com/MikalDr/ReginaldBank/wiki/Commands)
+* [Config](https://github.com/MikalDr/ReginaldBank/wiki/Config)
